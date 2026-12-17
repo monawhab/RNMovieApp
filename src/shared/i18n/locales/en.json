@@ -1,0 +1,24 @@
+{
+  "common": {
+    "appName": "Movie Explorer",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "ok": "OK"
+  },
+  "home": {
+    "title": "Movies",
+    "placeholder": "The movie list will appear here.",
+    "openSampleMovie": "Open a sample movie"
+  },
+  "details": {
+    "title": "Movie details",
+    "placeholder": "Details for movie #{{id}} will appear here."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "restartTitle": "Restart required",
+    "restartMessage": "The app will restart to apply the new language.",
+    "restartConfirm": "Restart"
+  }
+}
