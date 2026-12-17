@@ -1541,6 +1541,32 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
+  - react-native-config (1.7.2):
+    - react-native-config/App (= 1.7.2)
+  - react-native-config/App (1.7.2):
+    - hermes-engine
+    - RCTRequired
+    - RCTTypeSafety
+    - React-bridging
+    - React-Core
+    - React-Core-prebuilt
+    - React-cxxstableapi
+    - React-debug
+    - React-Fabric
+    - React-FabricImage
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/core
+    - ReactNativeDependencies
+    - Yoga
   - react-native-safe-area-context (5.11.1):
     - hermes-engine
     - RCTRequired
@@ -2121,6 +2147,7 @@ DEPENDENCIES:
   - React-Mapbuffer (from `../node_modules/react-native/ReactCommon`)
   - React-microtasksnativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/microtasks`)
   - React-mutationobservernativemodule (from `../node_modules/react-native/ReactCommon/react/nativemodule/mutationobserver`)
+  - react-native-config (from `../node_modules/react-native-config`)
   - react-native-safe-area-context (from `../node_modules/react-native-safe-area-context`)
   - React-NativeModulesApple (from `../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios`)
   - React-networking (from `../node_modules/react-native/ReactCommon/react/networking`)
@@ -2258,6 +2285,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/react/nativemodule/microtasks"
   React-mutationobservernativemodule:
     :path: "../node_modules/react-native/ReactCommon/react/nativemodule/mutationobserver"
+  react-native-config:
+    :path: "../node_modules/react-native-config"
   react-native-safe-area-context:
     :path: "../node_modules/react-native-safe-area-context"
   React-NativeModulesApple:
@@ -2387,6 +2416,7 @@ SPEC CHECKSUMS:
   React-Mapbuffer: e53f8fb3949f1344a02ac9ed3f0b727ae7e85a3e
   React-microtasksnativemodule: 9a78f60b4bf91a7731c259b33199a7c1f70af776
   React-mutationobservernativemodule: ac96ffd0e5eeeaad36e4d2451fc376f59563cd95
+  react-native-config: 885599183169d33927e98ba25a7e11cc75a5cd17
   react-native-safe-area-context: f240bd541c52942ff2b1904e9124e57a56ede020
   React-NativeModulesApple: 6710336db4e7f681d0c6a5c5348afc4705b0b38e
   React-networking: 53e2e426f860126e7816c5bf55affac1e526b4d6
@@ -2430,4 +2460,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 8e0288a6ed223b5ee6ee55fcefeff48d6353f0fd
 
-COCOAPODS: 1.15.2
+COCOAPODS: 1.16.2
