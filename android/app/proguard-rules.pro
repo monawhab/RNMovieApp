@@ -8,3 +8,6 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+
+# react-native-config: keep BuildConfig so release builds can read .env values
+-keep class com.rnmovieapp.BuildConfig { *; }
