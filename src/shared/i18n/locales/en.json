@@ -32,9 +32,11 @@
   },
   "details": {
     "title": "Movie details",
-    "placeholder": "Details for movie #{{id}} will appear here.",
-    "imagesCount_one": "{{count}} image available",
-    "imagesCount_other": "{{count}} images available"
+    "released": "Released {{date}}",
+    "unknownDate": "Release date unknown",
+    "genres": "Genres",
+    "overview": "Overview",
+    "noOverview": "No overview available."
   },
   "settings": {
     "title": "Settings",
