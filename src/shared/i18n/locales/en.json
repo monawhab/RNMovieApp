@@ -5,6 +5,25 @@
     "cancel": "Cancel",
     "ok": "OK"
   },
+  "auth": {
+    "subtitle": "Sign in to explore movies",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "showPassword": "Show",
+    "hidePassword": "Hide",
+    "login": "Log in",
+    "mockHint": "Demo login: any valid email and a password of 6+ characters.",
+    "errors": {
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Please enter your password.",
+      "passwordTooShort": "Password must be at least 6 characters.",
+      "invalidCredentials": "Incorrect email or password.",
+      "unknown": "Something went wrong. Please try again."
+    }
+  },
   "home": {
     "title": "Movies",
     "placeholder": "The movie list will appear here.",
@@ -19,6 +38,10 @@
     "language": "Language",
     "restartTitle": "Restart required",
     "restartMessage": "The app will restart to apply the new language.",
-    "restartConfirm": "Restart"
+    "restartConfirm": "Restart",
+    "account": "Account",
+    "logout": "Log out",
+    "logoutTitle": "Log out?",
+    "logoutMessage": "You will need to sign in again."
   }
 }

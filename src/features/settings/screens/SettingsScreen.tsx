@@ -1,7 +1,8 @@
 import React from 'react';
 import { Alert, StyleSheet, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { AppText, Screen } from '@/shared/components';
+import { useAuthStore } from '@/features/auth';
+import { AppText, Button, Screen } from '@/shared/components';
 import {
   changeLanguage,
   getCurrentLanguage,
@@ -17,6 +18,19 @@ const languageCodes = Object.keys(LANGUAGES) as LanguageCode[];
 export function SettingsScreen() {
   const { t } = useTranslation();
   const current = getCurrentLanguage();
+  const user = useAuthStore(state => state.user);
+  const logout = useAuthStore(state => state.logout);
+
+  const onLogout = () => {
+    Alert.alert(t('settings.logoutTitle'), t('settings.logoutMessage'), [
+      { text: t('common.cancel'), style: 'cancel' },
+      {
+        text: t('settings.logout'),
+        style: 'destructive',
+        onPress: () => logout(),
+      },
+    ]);
+  };
 
   const onSelect = (language: LanguageCode) => {
     if (language === current) {
@@ -50,6 +64,18 @@ export function SettingsScreen() {
             onPress={() => onSelect(code)}
           />
         ))}
+      </View>
+
+      <View style={styles.section}>
+        <AppText variant="subheading" color="textMuted">
+          {t('settings.account')}
+        </AppText>
+        {!!user && <AppText>{user.email}</AppText>}
+        <Button
+          title={t('settings.logout')}
+          variant="secondary"
+          onPress={onLogout}
+        />
       </View>
     </Screen>
   );
