@@ -32,13 +32,11 @@
   },
   "details": {
     "title": "تفاصيل الفيلم",
-    "placeholder": "ستظهر هنا تفاصيل الفيلم رقم {{id}}.",
-    "imagesCount_zero": "لا توجد صور",
-    "imagesCount_one": "صورة واحدة متاحة",
-    "imagesCount_two": "صورتان متاحتان",
-    "imagesCount_few": "{{count}} صور متاحة",
-    "imagesCount_many": "{{count}} صورة متاحة",
-    "imagesCount_other": "{{count}} صورة متاحة"
+    "released": "تاريخ الإصدار: {{date}}",
+    "unknownDate": "تاريخ الإصدار غير معروف",
+    "genres": "التصنيفات",
+    "overview": "نبذة",
+    "noOverview": "لا تتوفر نبذة."
   },
   "settings": {
     "title": "الإعدادات",
