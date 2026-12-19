@@ -5,6 +5,25 @@
     "cancel": "إلغاء",
     "ok": "حسنًا"
   },
+  "auth": {
+    "subtitle": "سجّل الدخول لاستكشاف الأفلام",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "6 أحرف على الأقل",
+    "showPassword": "إظهار",
+    "hidePassword": "إخفاء",
+    "login": "تسجيل الدخول",
+    "mockHint": "دخول تجريبي: أي بريد إلكتروني صالح وكلمة مرور من 6 أحرف أو أكثر.",
+    "errors": {
+      "emailRequired": "يرجى إدخال بريدك الإلكتروني.",
+      "emailInvalid": "يرجى إدخال بريد إلكتروني صالح.",
+      "passwordRequired": "يرجى إدخال كلمة المرور.",
+      "passwordTooShort": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.",
+      "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+      "unknown": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+    }
+  },
   "home": {
     "title": "الأفلام",
     "placeholder": "ستظهر قائمة الأفلام هنا.",
@@ -19,6 +38,10 @@
     "language": "اللغة",
     "restartTitle": "يلزم إعادة التشغيل",
     "restartMessage": "سيُعاد تشغيل التطبيق لتطبيق اللغة الجديدة.",
-    "restartConfirm": "إعادة التشغيل"
+    "restartConfirm": "إعادة التشغيل",
+    "account": "الحساب",
+    "logout": "تسجيل الخروج",
+    "logoutTitle": "تسجيل الخروج؟",
+    "logoutMessage": "ستحتاج إلى تسجيل الدخول مرة أخرى."
   }
 }

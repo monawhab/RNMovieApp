@@ -15,3 +15,19 @@ jest.mock('react-native-localize', () => ({
   ],
 }));
 jest.mock('react-native-restart', () => ({ restart: jest.fn() }));
+
+// In-memory fake Keychain.
+jest.mock('react-native-keychain', () => {
+  let stored = null;
+  return {
+    setGenericPassword: jest.fn(async (username, password) => {
+      stored = { username, password };
+      return { service: 'mock', storage: 'mock' };
+    }),
+    getGenericPassword: jest.fn(async () => stored || false),
+    resetGenericPassword: jest.fn(async () => {
+      stored = null;
+      return true;
+    }),
+  };
+});
