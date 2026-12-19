@@ -3,7 +3,8 @@
     "appName": "Movie Explorer",
     "retry": "Retry",
     "cancel": "Cancel",
-    "ok": "OK"
+    "ok": "OK",
+    "noImage": "No image"
   },
   "auth": {
     "subtitle": "Sign in to explore movies",
@@ -26,10 +27,8 @@
   },
   "home": {
     "title": "Movies",
-    "placeholder": "The movie list will appear here.",
-    "openSampleMovie": "Open a sample movie",
-    "loadedCount_one": "Loaded {{count}} movie",
-    "loadedCount_other": "Loaded {{count}} movies"
+    "empty": "No movies to show right now.",
+    "loadMoreRetry": "Couldn't load more. Tap to retry"
   },
   "details": {
     "title": "Movie details",

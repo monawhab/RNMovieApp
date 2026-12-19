@@ -3,7 +3,8 @@
     "appName": "مستكشف الأفلام",
     "retry": "إعادة المحاولة",
     "cancel": "إلغاء",
-    "ok": "حسنًا"
+    "ok": "حسنًا",
+    "noImage": "لا توجد صورة"
   },
   "auth": {
     "subtitle": "سجّل الدخول لاستكشاف الأفلام",
@@ -26,14 +27,8 @@
   },
   "home": {
     "title": "الأفلام",
-    "placeholder": "ستظهر قائمة الأفلام هنا.",
-    "openSampleMovie": "افتح فيلمًا تجريبيًا",
-    "loadedCount_zero": "لم يتم تحميل أي فيلم",
-    "loadedCount_one": "تم تحميل فيلم واحد",
-    "loadedCount_two": "تم تحميل فيلمين",
-    "loadedCount_few": "تم تحميل {{count}} أفلام",
-    "loadedCount_many": "تم تحميل {{count}} فيلمًا",
-    "loadedCount_other": "تم تحميل {{count}} فيلم"
+    "empty": "لا توجد أفلام لعرضها حاليًا.",
+    "loadMoreRetry": "تعذّر تحميل المزيد. اضغط لإعادة المحاولة"
   },
   "details": {
     "title": "تفاصيل الفيلم",
