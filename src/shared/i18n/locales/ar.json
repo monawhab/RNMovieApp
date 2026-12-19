@@ -27,11 +27,23 @@
   "home": {
     "title": "الأفلام",
     "placeholder": "ستظهر قائمة الأفلام هنا.",
-    "openSampleMovie": "افتح فيلمًا تجريبيًا"
+    "openSampleMovie": "افتح فيلمًا تجريبيًا",
+    "loadedCount_zero": "لم يتم تحميل أي فيلم",
+    "loadedCount_one": "تم تحميل فيلم واحد",
+    "loadedCount_two": "تم تحميل فيلمين",
+    "loadedCount_few": "تم تحميل {{count}} أفلام",
+    "loadedCount_many": "تم تحميل {{count}} فيلمًا",
+    "loadedCount_other": "تم تحميل {{count}} فيلم"
   },
   "details": {
     "title": "تفاصيل الفيلم",
-    "placeholder": "ستظهر هنا تفاصيل الفيلم رقم {{id}}."
+    "placeholder": "ستظهر هنا تفاصيل الفيلم رقم {{id}}.",
+    "imagesCount_zero": "لا توجد صور",
+    "imagesCount_one": "صورة واحدة متاحة",
+    "imagesCount_two": "صورتان متاحتان",
+    "imagesCount_few": "{{count}} صور متاحة",
+    "imagesCount_many": "{{count}} صورة متاحة",
+    "imagesCount_other": "{{count}} صورة متاحة"
   },
   "settings": {
     "title": "الإعدادات",
@@ -43,5 +55,14 @@
     "logout": "تسجيل الخروج",
     "logoutTitle": "تسجيل الخروج؟",
     "logoutMessage": "ستحتاج إلى تسجيل الدخول مرة أخرى."
+  },
+  "errors": {
+    "network": "لا يوجد اتصال بالإنترنت. تحقق من اتصالك وحاول مرة أخرى.",
+    "timeout": "استغرق الطلب وقتًا طويلاً. يرجى المحاولة مرة أخرى.",
+    "unauthorized": "رفضت خدمة الأفلام رمز الوصول. تحقق من TMDB_ACCESS_TOKEN في ملف ‎.env.",
+    "notFound": "لم نتمكن من العثور على ذلك.",
+    "rateLimited": "طلبات كثيرة جدًا. يرجى الانتظار قليلًا ثم المحاولة مرة أخرى.",
+    "server": "تواجه خدمة الأفلام مشكلات. يرجى المحاولة لاحقًا.",
+    "unknown": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
   }
 }

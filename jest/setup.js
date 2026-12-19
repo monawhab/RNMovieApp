@@ -31,3 +31,10 @@ jest.mock('react-native-keychain', () => {
     }),
   };
 });
+
+// .env values for tests (the real ones are compiled into the native app).
+jest.mock('react-native-config', () => ({
+  TMDB_ACCESS_TOKEN: 'test-token',
+  TMDB_BASE_URL: 'https://api.themoviedb.org/3',
+  TMDB_IMAGE_BASE_URL: 'https://image.tmdb.org/t/p',
+}));

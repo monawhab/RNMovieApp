@@ -27,11 +27,15 @@
   "home": {
     "title": "Movies",
     "placeholder": "The movie list will appear here.",
-    "openSampleMovie": "Open a sample movie"
+    "openSampleMovie": "Open a sample movie",
+    "loadedCount_one": "Loaded {{count}} movie",
+    "loadedCount_other": "Loaded {{count}} movies"
   },
   "details": {
     "title": "Movie details",
-    "placeholder": "Details for movie #{{id}} will appear here."
+    "placeholder": "Details for movie #{{id}} will appear here.",
+    "imagesCount_one": "{{count}} image available",
+    "imagesCount_other": "{{count}} images available"
   },
   "settings": {
     "title": "Settings",
@@ -43,5 +47,14 @@
     "logout": "Log out",
     "logoutTitle": "Log out?",
     "logoutMessage": "You will need to sign in again."
+  },
+  "errors": {
+    "network": "No internet connection. Check your connection and try again.",
+    "timeout": "The request took too long. Please try again.",
+    "unauthorized": "The movie service rejected our access token. Check TMDB_ACCESS_TOKEN in .env.",
+    "notFound": "We couldn't find that.",
+    "rateLimited": "Too many requests. Please wait a moment and try again.",
+    "server": "The movie service is having problems. Please try again later.",
+    "unknown": "Something went wrong. Please try again."
   }
 }
