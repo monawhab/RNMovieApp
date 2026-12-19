@@ -1,0 +1,31 @@
+import { apiClient } from '@/shared/api';
+import type { LanguageCode } from '@/shared/i18n';
+import type { MovieDetails, MovieSummary, Paged } from './types';
+
+/** Plain functions that call TMDB. No React here, so they're easy to test and reuse. */
+export const moviesApi = {
+  async getPopular(page: number): Promise<Paged<MovieSummary>> {
+    const { data } = await apiClient.get<Paged<MovieSummary>>(
+      '/movie/popular',
+      {
+        params: { page },
+      },
+    );
+    return data;
+  },
+
+  /** Details + images in a single request (append_to_response). */
+  async getDetails(
+    movieId: number,
+    language: LanguageCode,
+  ): Promise<MovieDetails> {
+    const { data } = await apiClient.get<MovieDetails>(`/movie/${movieId}`, {
+      params: {
+        append_to_response: 'images',
+        // Images in the app language, English, and language-less ones (most backdrops).
+        include_image_language: `${language},en,null`,
+      },
+    });
+    return data;
+  },
+};
