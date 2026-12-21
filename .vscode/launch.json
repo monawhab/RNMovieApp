@@ -1,0 +1,59 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach to Hermes application",
+      "cwd": "${workspaceFolder}",
+      "type": "reactnativedirect",
+      "request": "attach"
+    },
+    {
+      "name": "Hermes: Metro origin proxy (8082)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "-e",
+        "const http=require('http'),net=require('net');const T=8081,P=+process.env.P||8082;const s=http.createServer((q,r)=>{console.log(\"HTTP \"+q.method+\" \"+q.url);const u=http.request({host:'127.0.0.1',port:T,path:q.url,method:q.method,headers:q.headers},x=>{let b=[];x.on('data',d=>b.push(d));x.on('end',()=>{let o=Buffer.concat(b);if(q.url.startsWith('/json')){o=Buffer.from(o.toString().split('localhost:'+T).join('localhost:'+P));delete x.headers['content-length']}r.writeHead(x.statusCode,x.headers);r.end(o)})});u.on('error',e=>{r.writeHead(502);r.end(String(e))});q.pipe(u)});s.on('upgrade',(q,c,h)=>{console.log(\"WS \"+q.url);c.on(\"close\",()=>console.log(\"WS closed \"+q.url));const u=net.connect(T,'127.0.0.1',()=>{let l=q.method+' '+q.url+' HTTP/1.1\\r\\n';for(let i=0;i<q.rawHeaders.length;i+=2)if(!/^(origin|host)$/i.test(q.rawHeaders[i]))l+=q.rawHeaders[i]+': '+q.rawHeaders[i+1]+'\\r\\n';l+='Host: localhost:'+T+'\\r\\nOrigin: http://localhost:'+T+'\\r\\n\\r\\n';u.write(l);u.write(h);c.pipe(u).pipe(c)});u.on('error',()=>c.destroy());c.on('error',()=>u.destroy())});s.listen(P,'127.0.0.1',()=>console.log('origin proxy :'+P+' -> :'+T));"
+      ],
+      "env": {
+        "P": "8082"
+      },
+      "console": "internalConsole",
+      "presentation": {
+        "hidden": true
+      }
+    },
+    {
+      "name": "Hermes: attach (VS Code breakpoints)",
+      "type": "node",
+      "request": "attach",
+      "address": "localhost",
+      "port": 8082,
+      "cwd": "${workspaceFolder}",
+      "sourceMaps": true,
+      "resolveSourceMapLocations": null,
+      "skipFiles": [
+        "<node_internals>/**",
+        "**/node_modules/**"
+      ],
+      "timeout": 20000,
+      "sourceMapPathOverrides": {
+        "/[metro-project]/*": "${workspaceFolder}/*",
+        "[metro-project]/*": "${workspaceFolder}/*"
+      },
+      "autoAttachChildProcesses": false,
+      "attachExistingChildren": false
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Debug RN (Hermes) with VS Code breakpoints",
+      "configurations": [
+        "Hermes: Metro origin proxy (8082)",
+        "Hermes: attach (VS Code breakpoints)"
+      ],
+      "stopAll": true
+    }
+  ]
+}
