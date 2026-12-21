@@ -1,0 +1,61 @@
+{
+  "common": {
+    "appName": "Movie Explorer",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "noImage": "No image"
+  },
+  "auth": {
+    "subtitle": "Sign in to explore movies",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "showPassword": "Show",
+    "hidePassword": "Hide",
+    "login": "Log in",
+    "mockHint": "Demo login: any valid email and a password of 6+ characters.",
+    "errors": {
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Please enter your password.",
+      "passwordTooShort": "Password must be at least 6 characters.",
+      "invalidCredentials": "Incorrect email or password.",
+      "unknown": "Something went wrong. Please try again."
+    }
+  },
+  "home": {
+    "title": "Movies",
+    "empty": "No movies to show right now.",
+    "loadMoreRetry": "Couldn't load more. Tap to retry"
+  },
+  "details": {
+    "title": "Movie details",
+    "released": "Released {{date}}",
+    "unknownDate": "Release date unknown",
+    "genres": "Genres",
+    "overview": "Overview",
+    "noOverview": "No overview available."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "restartTitle": "Restart required",
+    "restartMessage": "The app will restart to apply the new language.",
+    "restartConfirm": "Restart",
+    "account": "Account",
+    "logout": "Log out",
+    "logoutTitle": "Log out?",
+    "logoutMessage": "You will need to sign in again."
+  },
+  "errors": {
+    "network": "No internet connection. Check your connection and try again.",
+    "timeout": "The request took too long. Please try again.",
+    "unauthorized": "The movie service rejected our access token. Check TMDB_ACCESS_TOKEN in .env.",
+    "notFound": "We couldn't find that.",
+    "rateLimited": "Too many requests. Please wait a moment and try again.",
+    "server": "The movie service is having problems. Please try again later.",
+    "unknown": "Something went wrong. Please try again."
+  }
+}
