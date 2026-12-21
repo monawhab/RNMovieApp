@@ -48,7 +48,8 @@
     "unknownDate": "تاريخ الإصدار غير معروف",
     "genres": "التصنيفات",
     "overview": "نبذة",
-    "noOverview": "لا تتوفر نبذة."
+    "noOverview": "لا تتوفر نبذة.",
+    "cast": "طاقم التمثيل"
   },
   "settings": {
     "title": "الإعدادات",

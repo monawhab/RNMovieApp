@@ -9,6 +9,7 @@ export const ImageSize = {
   posterLarge: 'w500',
   backdrop: 'w780',
   backdropLarge: 'w1280',
+  profile: 'w185', // cast photos
 } as const;
 
 export type ImageSizeValue = (typeof ImageSize)[keyof typeof ImageSize];

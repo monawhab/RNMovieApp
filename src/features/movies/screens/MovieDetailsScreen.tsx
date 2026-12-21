@@ -10,6 +10,7 @@ import { colors, spacing } from '@/shared/theme';
 import { formatDate } from '@/shared/utils';
 import { FavoriteButton } from '@/features/favorites/components/FavoriteButton';
 import type { MovieDetails } from '../api/types';
+import { CastList } from '../components/CastList';
 import { GenreChips } from '../components/GenreChips';
 import { ImageCarousel } from '../components/ImageCarousel';
 import { useMovieDetails } from '../hooks/useMovieDetails';
@@ -93,6 +94,13 @@ export function MovieDetailsScreen({ route }: AppScreenProps<'MovieDetails'>) {
             {movie.overview || t('details.noOverview')}
           </AppText>
         </View>
+
+        {!!movie.credits?.cast.length && (
+          <View style={styles.section}>
+            <AppText variant="subheading">{t('details.cast')}</AppText>
+            <CastList cast={movie.credits.cast} />
+          </View>
+        )}
       </View>
     </ScrollView>
   );
