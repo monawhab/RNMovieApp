@@ -48,7 +48,8 @@
     "unknownDate": "Release date unknown",
     "genres": "Genres",
     "overview": "Overview",
-    "noOverview": "No overview available."
+    "noOverview": "No overview available.",
+    "cast": "Cast"
   },
   "settings": {
     "title": "Settings",
