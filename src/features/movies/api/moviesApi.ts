@@ -14,6 +14,17 @@ export const moviesApi = {
     return data;
   },
 
+  /** Movies whose title matches `query`, page by page (same shape as popular). */
+  async searchMovies(
+    query: string,
+    page: number,
+  ): Promise<Paged<MovieSummary>> {
+    const { data } = await apiClient.get<Paged<MovieSummary>>('/search/movie', {
+      params: { query, page },
+    });
+    return data;
+  },
+
   /** Details + images in a single request (append_to_response). */
   async getDetails(
     movieId: number,
