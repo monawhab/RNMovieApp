@@ -8,6 +8,7 @@ import { ImageSize, tmdbImageUrl } from '@/shared/config';
 import { AppText, RatingBadge, StateView } from '@/shared/components';
 import { colors, spacing } from '@/shared/theme';
 import { formatDate } from '@/shared/utils';
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton';
 import type { MovieDetails } from '../api/types';
 import { GenreChips } from '../components/GenreChips';
 import { ImageCarousel } from '../components/ImageCarousel';
@@ -60,7 +61,12 @@ export function MovieDetailsScreen({ route }: AppScreenProps<'MovieDetails'>) {
       <ImageCarousel images={carouselImages(movie)} />
 
       <View style={styles.body}>
-        <AppText variant="title">{movie.title}</AppText>
+        <View style={styles.titleRow}>
+          <AppText variant="title" style={styles.title}>
+            {movie.title}
+          </AppText>
+          <FavoriteButton movie={movie} />
+        </View>
         {!!movie.tagline && (
           <AppText color="textMuted">{movie.tagline}</AppText>
         )}
@@ -99,6 +105,8 @@ const styles = StyleSheet.create({
     paddingTop: spacing.lg,
     gap: spacing.md,
   },
+  titleRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
+  title: { flex: 1 },
   metaRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   section: { gap: spacing.sm, marginTop: spacing.sm },
 });
