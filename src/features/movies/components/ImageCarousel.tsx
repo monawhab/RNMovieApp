@@ -13,6 +13,8 @@ import { colors, radius, spacing } from '@/shared/theme';
 type Props = {
   /** Full image URLs. An empty list shows the "No image" placeholder. */
   images: string[];
+  /** Carousel width; defaults to the full screen width (tablets pass a narrower pane). */
+  width?: number;
 };
 
 const ASPECT_RATIO = 16 / 9; // TMDB backdrops are 16:9
@@ -22,9 +24,10 @@ const ASPECT_RATIO = 16 / 9; // TMDB backdrops are 16:9
  * Built on a horizontal FlatList with pagingEnabled (one image per swipe),
  * so it needs no extra library and mirrors correctly in RTL.
  */
-export function ImageCarousel({ images }: Props) {
+export function ImageCarousel({ images, width: widthProp }: Props) {
   const { t } = useTranslation();
-  const { width } = useWindowDimensions();
+  const { width: screenWidth } = useWindowDimensions();
+  const width = widthProp ?? screenWidth;
   const height = width / ASPECT_RATIO;
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -60,7 +63,8 @@ export function ImageCarousel({ images }: Props) {
   }
 
   return (
-    <View>
+    // Fixed size so a horizontal list doesn't stretch over the whole row on tablets.
+    <View style={{ width, height }}>
       <FlatList
         data={images}
         keyExtractor={item => item}
