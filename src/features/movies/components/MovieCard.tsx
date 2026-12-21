@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { ImageSize, tmdbImageUrl } from '@/shared/config';
 import { AppText, RatingBadge, RemoteImage } from '@/shared/components';
 import { colors, radius, spacing } from '@/shared/theme';
+// Direct file import (not the feature index) to avoid an import cycle with FavoritesScreen.
+import { FavoriteButton } from '@/features/favorites/components/FavoriteButton';
 import type { MovieSummary } from '../api/types';
 
 type Props = {
@@ -37,6 +39,9 @@ export const MovieCard = memo(function MovieCardView({
         <View style={styles.badge}>
           <RatingBadge rating={movie.vote_average} />
         </View>
+        <View style={styles.favorite}>
+          <FavoriteButton movie={movie} />
+        </View>
       </View>
       <AppText variant="subheading" numberOfLines={2} style={styles.title}>
         {movie.title}
@@ -58,5 +63,6 @@ const styles = StyleSheet.create({
   poster: { width: '100%', aspectRatio: 2 / 3 },
   // `start` means left in English and right in Arabic.
   badge: { position: 'absolute', top: spacing.sm, start: spacing.sm },
+  favorite: { position: 'absolute', top: spacing.sm, end: spacing.sm },
   title: { padding: spacing.sm },
 });

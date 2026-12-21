@@ -10,6 +10,7 @@ export type AppStackParamList = {
   Home: undefined;
   MovieDetails: { movieId: number };
   Settings: undefined;
+  Favorites: undefined;
 };
 
 export type AppScreenProps<T extends keyof AppStackParamList> =

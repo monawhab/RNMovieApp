@@ -30,13 +30,26 @@
     "empty": "No movies to show right now.",
     "loadMoreRetry": "Couldn't load more. Tap to retry"
   },
+  "search": {
+    "placeholder": "Search movies",
+    "clear": "Clear search",
+    "empty": "No movies match \"{{query}}\"."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "open": "Open favorites",
+    "add": "Add to favorites",
+    "remove": "Remove from favorites",
+    "empty": "No favorites yet. Tap ♡ on a movie to save it here."
+  },
   "details": {
     "title": "Movie details",
     "released": "Released {{date}}",
     "unknownDate": "Release date unknown",
     "genres": "Genres",
     "overview": "Overview",
-    "noOverview": "No overview available."
+    "noOverview": "No overview available.",
+    "cast": "Cast"
   },
   "settings": {
     "title": "Settings",

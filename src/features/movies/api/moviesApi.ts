@@ -14,14 +14,25 @@ export const moviesApi = {
     return data;
   },
 
-  /** Details + images in a single request (append_to_response). */
+  /** Movies whose title matches `query`, page by page (same shape as popular). */
+  async searchMovies(
+    query: string,
+    page: number,
+  ): Promise<Paged<MovieSummary>> {
+    const { data } = await apiClient.get<Paged<MovieSummary>>('/search/movie', {
+      params: { query, page },
+    });
+    return data;
+  },
+
+  /** Details + images + cast in a single request (append_to_response). */
   async getDetails(
     movieId: number,
     language: LanguageCode,
   ): Promise<MovieDetails> {
     const { data } = await apiClient.get<MovieDetails>(`/movie/${movieId}`, {
       params: {
-        append_to_response: 'images',
+        append_to_response: 'images,credits',
         // Images in the app language, English, and language-less ones (most backdrops).
         include_image_language: `${language},en,null`,
       },

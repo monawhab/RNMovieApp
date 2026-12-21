@@ -1,4 +1,4 @@
-export { storage, StorageKeys } from './storage';
+export { storage, StorageKeys, zustandStorage } from './storage';
 export {
   saveSession,
   loadSession,

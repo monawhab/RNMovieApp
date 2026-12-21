@@ -26,6 +26,14 @@ export type TmdbImage = {
   iso_639_1: string | null;
 };
 
+/** One actor from TMDB credits. `profile_path` is null when TMDB has no photo. */
+export type CastMember = {
+  id: number;
+  name: string;
+  character: string;
+  profile_path: string | null;
+};
+
 export type MovieDetails = MovieSummary & {
   overview: string;
   genres: Genre[];
@@ -34,5 +42,8 @@ export type MovieDetails = MovieSummary & {
   images?: {
     backdrops: TmdbImage[];
     posters: TmdbImage[];
+  };
+  credits?: {
+    cast: CastMember[];
   };
 };
