@@ -35,6 +35,13 @@
     "clear": "Clear search",
     "empty": "No movies match \"{{query}}\"."
   },
+  "favorites": {
+    "title": "Favorites",
+    "open": "Open favorites",
+    "add": "Add to favorites",
+    "remove": "Remove from favorites",
+    "empty": "No favorites yet. Tap ♡ on a movie to save it here."
+  },
   "details": {
     "title": "Movie details",
     "released": "Released {{date}}",

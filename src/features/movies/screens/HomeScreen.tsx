@@ -3,7 +3,6 @@ import {
   ActivityIndicator,
   RefreshControl,
   StyleSheet,
-  useWindowDimensions,
   View,
 } from 'react-native';
 import { FlashList } from '@shopify/flash-list';
@@ -11,7 +10,7 @@ import { useTranslation } from 'react-i18next';
 import type { AppScreenProps } from '@/app/navigation';
 import { errorMessageKey } from '@/shared/api';
 import { Button, Screen, StateView } from '@/shared/components';
-import { useDebouncedValue } from '@/shared/hooks';
+import { useDebouncedValue, useGridColumns } from '@/shared/hooks';
 import { colors, spacing } from '@/shared/theme';
 import type { MovieSummary } from '../api/types';
 import { MovieCard } from '../components/MovieCard';
@@ -19,13 +18,9 @@ import { SearchBar } from '../components/SearchBar';
 import { usePopularMovies } from '../hooks/usePopularMovies';
 import { useSearchMovies } from '../hooks/useSearchMovies';
 
-/** Wider screens (tablets, landscape) get more columns. */
-const MIN_CARD_WIDTH = 160;
-
 export function HomeScreen({ navigation }: AppScreenProps<'Home'>) {
   const { t } = useTranslation();
-  const { width } = useWindowDimensions();
-  const numColumns = Math.max(2, Math.floor(width / MIN_CARD_WIDTH));
+  const numColumns = useGridColumns();
 
   // What the user types, and the same text once they pause typing (that one hits the API).
   const [searchText, setSearchText] = useState('');
